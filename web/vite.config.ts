@@ -31,8 +31,8 @@ export default defineConfig({
         short_name: "Gin Roam",
         description:
           "Learn gin, host live tastings, and score every pour together.",
-        theme_color: "#2B4EFF",
-        background_color: "#FFF3DC",
+        theme_color: "#1D4A6E",
+        background_color: "#F7F4EF",
         display: "standalone",
         start_url: "/",
         icons: [
