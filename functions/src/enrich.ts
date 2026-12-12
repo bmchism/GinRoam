@@ -20,10 +20,9 @@ Be accurate and conservative: if you are unsure of a field, omit it rather than 
 JSON shape:
 {
   "brand": string (brand name), "name": string (full bottle name),
-  "distillery": string (producing distillery, e.g. "Buffalo Trace"),
+  "distillery": string (producing distillery, e.g. "Tanqueray"),
   "expression": "London Dry"|"Plymouth"|"Old Tom"|"Navy Strength"|"Contemporary"|"Barrel-Aged"|"Genever"|"Sloe Gin",
-  "abv": number, "region": string (e.g. "Kentucky"),
-  "mashBill"?: string (e.g. "Wheated" or "75% corn, 13% rye, 12% malted barley"),
+  "abv": number, "region": string (e.g. "England"),
   "age"?: string (age statement, e.g. "10 Year" or "NAS"),
   "aging"?: string, "aromas": string[], "flavors": string[],
   "tastingNotes"?: string, "story"?: string,
@@ -31,14 +30,9 @@ JSON shape:
 }`;
 
 const ACCENTS: Record<string, string> = {
-  Straight: "#8C4A2F",
-  "Single Barrel": "#A66A33",
-  "Small Batch": "#B5651D",
-  "Bottled-in-Bond": "#7A3B1E",
-  Wheated: "#C28A3D",
-  "High Rye": "#9A5A2A",
-  "Barrel Proof": "#6E2F1A",
-  Rye: "#5E3A1E",
+  "London Dry": "#2E6B52", Plymouth: "#2F5D73", "Old Tom": "#A66A33",
+  "Navy Strength": "#1F3A5F", Contemporary: "#5B7F5A", "Barrel-Aged": "#8C4A2F",
+  Genever: "#8A6B2E", "Sloe Gin": "#6E2A4A",
 };
 
 interface RawBottle extends Partial<Bottle> {
@@ -88,7 +82,7 @@ export const handler = async (event: EnrichEvent): Promise<Bottle> => {
     expression: raw.expression,
     abv: raw.abv ?? 40,
     proof: Math.round((raw.abv ?? 40) * 2),
-    region: raw.region ?? "Kentucky",
+    region: raw.region,
     mashBill: raw.mashBill,
     age: raw.age,
     waterSource: raw.waterSource,
@@ -136,7 +130,7 @@ function buildUserText(e: EnrichEvent): string {
       distillery ? ` (distillery ${distillery})` : ""
     }. Return only JSON.`;
   }
-  return "Identify the bourbon in this label photo and return only the JSON catalog entry.";
+  return "Identify the gin in this label photo and return only the JSON catalog entry.";
 }
 
 // Check the cache before enriching (used by recognize/prewarm to skip work).
