@@ -2,7 +2,7 @@ import type { Bottle } from "../types";
 import { bottleById } from "./bottles";
 export interface Flight {id:string;title:string;subtitle:string;bottleIds:string[];curated:boolean;}
 export const curatedFlights: Flight[] = [
-  {id:"gin-101",title:"Gin 101",subtitle:"Classic to contemporary — the essential intro flight.",bottleIds:["tanqueray","beefeater","hendricks","botanist"],curated:true},
+  {id:"gin-101",title:"Gin 101",subtitle:"Classic to contemporary: the essential intro flight.",bottleIds:["tanqueray","beefeater","hendricks","botanist"],curated:true},
   {id:"london-dry-classics",title:"London Dry Classics",subtitle:"Juniper-forward, bone-dry, built for a proper G&T.",bottleIds:["tanqueray","beefeater","sipsmith","fords"],curated:true},
   {id:"contemporary-craft",title:"Contemporary & Craft",subtitle:"New-wave gins pushing botanical boundaries.",bottleIds:["hendricks","monkey-47","botanist","aviation"],curated:true},
   {id:"around-the-world",title:"Around the World in Gin",subtitle:"London, Plymouth, Black Forest, Islay, Kyoto, Portland.",bottleIds:["beefeater","plymouth","monkey-47","botanist","ki-no-bi","aviation"],curated:true},
