@@ -848,7 +848,7 @@ function BottlesPanel() {
               <span style={{ fontWeight: 600 }}>{b.name}</span>
               <span className="badge" style={b.verified ? { background: "var(--success-bg)", color: "var(--gin-deep)" } : { background: "var(--warning-bg)", color: "var(--amber)" }}>{b.verified ? "verified" : "pending"}</span>
             </div>
-            <div className="muted" style={{ fontSize: 13, marginTop: 2 }}>{b.style ?? b.expression} · {b.producer ?? b.distillery} · {b.abv}%{(b.style ?? b.expression) === "Bottled-in-Bond" ? " · 🏛️" : ""}</div>
+            <div className="muted" style={{ fontSize: 13, marginTop: 2 }}>{b.style ?? b.expression} · {b.producer ?? b.distillery} · {b.abv}%</div>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 10 }}>
               <button className="btn ghost" style={{ marginLeft: 0, padding: "8px 12px", fontSize: 13 }} disabled={busy === b.id} onClick={() => patch(b, { verified: !b.verified })}>{b.verified ? "Unverify" : "Verify ✓"}</button>
               <button className="btn ghost" style={{ marginLeft: 0, padding: "8px 12px", fontSize: 13 }} disabled={busy === b.id} onClick={() => { const v = window.prompt("Distillery ID:", b.distilleryId); if (v) patch(b, { distilleryId: v }); }}>Distillery</button>

@@ -15,8 +15,8 @@ const FAQS: { q: string; a: string }[] = [
     a: "Enter the same email you used before. Your tastings are saved under it. We store nothing else about you.",
   },
   {
-    q: "What does “Bottled-in-Bond” mean?",
-    a: "Bottled-in-Bond is gin's gold standard, set by the Bottled-in-Bond Act of 1897: 100 proof, the product of one distillery and one distilling season, aged at least four years in a federally bonded warehouse. It's a legal guarantee of authenticity and provenance — and nothing but water may be added to proof it down. We label these expressions where verified.",
+    q: "What does “London Dry” mean?",
+    a: "It describes how the gin is made, not where. All the flavor comes from distilling with real botanicals, juniper leads, and nothing is added afterwards except more neutral spirit, water and a trace of sweetening. It can be made anywhere.",
   },
   {
     q: "Are my tasting notes private?",

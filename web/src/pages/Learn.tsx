@@ -5,8 +5,8 @@ import { articles } from "../data/learn";
 import { wineTypeGuides } from "../data/learn";
 
 const VIDEOS = [
-  { id: "Wq3HvFCgTfk", title: "Gin 101 — A Beginner's Guide" },
-  { id: "8wBfStXP6PE", title: "How to Taste Gin Like a Pro" },
+  { id: "pM0ffDM2B6I", title: "The 6 most common gin botanicals" },
+  { id: "9Kk_JyG_cjI", title: "How a distillery makes and bottles its gin" },
 ];
 
 export default function Learn() {
@@ -16,7 +16,7 @@ export default function Learn() {
       <main className="screen">
         <div className="page-title">
           <span className="kicker">Gin 101</span>
-          <h1>Learn the Barrel</h1>
+          <h1>Learn the Botanicals</h1>
           <p>
             What gin is, how it's made, and what sets each style apart —
             the foundation for a great tasting.
@@ -95,10 +95,10 @@ export default function Learn() {
           <h2>How Gin Is Made</h2>
         </div>
         <Link to="/learn/process" className="journey-cta tap">
-          <div className="journey-scene" style={{ display: "grid", placeItems: "center", fontSize: 44 }}>🛢️</div>
+          <div className="journey-scene" style={{ display: "grid", placeItems: "center", fontSize: 44 }}>🌿</div>
           <div className="journey-body">
             <div className="journey-title">The 8-stage journey</div>
-            <p>Grain to glass — tap through an interactive, illustrated walkthrough of how gin is made.</p>
+            <p>Botanicals to glass — tap through an interactive, illustrated walkthrough of how gin is made.</p>
             <span className="journey-go">Start the journey →</span>
           </div>
         </Link>

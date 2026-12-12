@@ -6,11 +6,12 @@ import { distilleries } from "../data/distilleries";
 import { BarrelIcon } from "../icons";
 
 const all = Object.values(distilleries);
-const countries = [...new Set(all.map((w) => w.country || "Other"))].sort();
+const countryOf = (region: string) => region.split(",").pop()!.trim();
+const countries = [...new Set(all.map((w) => countryOf(w.region)))].sort();
 
 export default function Distilleries() {
   const [filter, setFilter] = useState("All");
-  const shown = filter === "All" ? all : all.filter((w) => (w.country || "Other") === filter);
+  const shown = filter === "All" ? all : all.filter((w) => countryOf(w.region) === filter);
 
   return (
     <>
@@ -19,7 +20,7 @@ export default function Distilleries() {
         <div className="page-title">
           <span className="kicker">Meet the producers</span>
           <h1>Gin Distilleries</h1>
-          <p>From Buffalo Trace to Heaven Hill — the people and places behind the bottles.</p>
+          <p>From London to Kyoto — the places and people behind the bottles.</p>
         </div>
 
         <div className="chips">
@@ -45,7 +46,7 @@ export default function Distilleries() {
                   <div style={{ minWidth: 0 }}>
                     <div style={{ fontFamily: "var(--serif)", fontWeight: 600, fontSize: 16 }}>{w.name}</div>
                     <div style={{ fontSize: 13, color: "var(--muted)", marginTop: 2 }}>
-                      {w.region}{w.country ? ` · ${w.country}` : ""}
+                      {w.region}
                     </div>
                   </div>
                 </div>

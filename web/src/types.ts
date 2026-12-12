@@ -2,34 +2,34 @@
 // Mirrors shared/src/types.ts — the single source of truth.
 
 export type GinStyle =
-  | "Straight"
-  | "Single Barrel"
-  | "Small Batch"
-  | "Bottled-in-Bond"
-  | "Wheated"
-  | "High Rye"
-  | "Barrel Proof"
-  | "Rye";
+  | "London Dry"
+  | "Plymouth"
+  | "Old Tom"
+  | "Navy Strength"
+  | "Contemporary"
+  | "Barrel-Aged"
+  | "Genever"
+  | "Sloe Gin";
 
 // Expression is the gin style category (alias kept for the tasting engine,
 // which is spirit-agnostic and refers to a bottle's category as its "expression").
 export type Expression = GinStyle;
 
 export const EXPRESSIONS: GinStyle[] = [
-  "Straight",
-  "Single Barrel",
-  "Small Batch",
-  "Bottled-in-Bond",
-  "Wheated",
-  "High Rye",
-  "Barrel Proof",
-  "Rye",
+  "London Dry",
+  "Plymouth",
+  "Old Tom",
+  "Navy Strength",
+  "Contemporary",
+  "Barrel-Aged",
+  "Genever",
+  "Sloe Gin",
 ];
 
 export interface Distillery {
   id: string;
   name: string;
-  region: string; // e.g. "Frankfort, Kentucky"
+  region: string; // e.g. "London, England"
   country?: string;
   masterDistiller?: string;
   otherBrands?: string[];
@@ -54,7 +54,7 @@ export interface Bottle {
   expression: Expression;
   wineType?: string;
   abv: number;
-  region?: string; // e.g. "Kentucky"
+  region?: string; // e.g. "Islay, Scotland"
   // Style / production
   producer?: string;
   distilleryId?: string;
@@ -66,8 +66,8 @@ export interface Bottle {
   fermentation?: string;
   stillType?: string;
   distillation?: string;
-  charLevel?: string; // barrel char level, e.g. "#4 (alligator char)"
-  aging?: string; // maturation, e.g. "Aged 6 years in new charred oak"
+  charLevel?: string; // barrel char level, cask char, if published
+  aging?: string; // maturation, e.g. "Rested 6 months in oak"
   // Sensory
   aromas: string[];
   flavors: string[];

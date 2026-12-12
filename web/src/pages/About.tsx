@@ -20,9 +20,9 @@ export default function About() {
 
         <div className="section-head"><span className="kicker">Why we built it</span><h2>Gin, demystified</h2></div>
         <p>
-          Great gin is grain, water, time, and new charred oak — nothing hidden. We make it
+          Great gin is a clean spirit, juniper, and whatever else the distiller dreams up. We make it
           easy to learn how each bottle is made, what sets it apart, and how to taste it like you
-          mean it — from everyday pours to <strong>Bottled-in-Bond</strong> classics.
+          mean it — from classic <strong>London Dry</strong> to new-wave botanical gins.
           No snobbery, no gatekeeping — just a better night around the glass.
         </p>
 

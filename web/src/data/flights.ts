@@ -7,7 +7,7 @@ export const curatedFlights: Flight[] = [
   {id:"contemporary-craft",title:"Contemporary & Craft",subtitle:"New-wave gins pushing botanical boundaries.",bottleIds:["hendricks","monkey-47","botanist","aviation"],curated:true},
   {id:"around-the-world",title:"Around the World in Gin",subtitle:"London, Plymouth, Black Forest, Islay, Kyoto, Portland.",bottleIds:["beefeater","plymouth","monkey-47","botanist","ki-no-bi","aviation"],curated:true},
   {id:"japanese-gin",title:"Japanese Precision",subtitle:"Yuzu, cherry blossom, and green tea meet juniper.",bottleIds:["ki-no-bi","roku"],curated:true},
-  {id:"navy-and-barrel",title:"High Proof & Barrel-Aged",subtitle:"Intense navy strength and oak-aged complexity.",bottleIds:["navy-strength-plymouth","tanqueray-no-ten","monkey-47"],curated:true},
+  {id:"navy-and-barrel",title:"High Strength",subtitle:"Navy strength and other bold, higher-ABV pours.",bottleIds:["navy-strength-plymouth","tanqueray-no-ten","monkey-47"],curated:true},
 ];
 export const bottlesForFlight = (f:Flight):Bottle[] => f.bottleIds.map(id=>bottleById(id)).filter((b):b is Bottle=>Boolean(b));
 const CURRENT="gin.customFlight";

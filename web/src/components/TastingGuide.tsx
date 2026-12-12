@@ -7,37 +7,25 @@ import { articleBySlug, wineTypeGuides } from "../data/learn";
 // Rich, interactive version of the "How to Taste Gin" article. Text comes
 // from learn.ts (single source); this adds visuals + interactivity on top.
 
-const STEP_ICONS = ["🥃", "👁️", "👃", "👅", "⏱️", "💧"]; // set up, look, nose, taste, finish, add water
+const STEP_ICONS = ["🥃", "👁️", "👃", "👅", "⏱️", "💧"]; // set up, look, nose, taste, finish, with tonic
 const STEP_TINTS = ["var(--accent-1)", "var(--ink-soft)", "var(--primary)", "var(--primary)", "var(--ink-soft)", "var(--accent-1)"];
 
 import { FLAVOR_GROUPS as FLAVORS } from "./FlavorWheel";
 
 const GLASSES = [
-  { emoji: "🥃", name: "Glencairn / Copita", verdict: "best", note: "Tulip bowl and narrow rim funnel aroma straight to your nose — the gin standard." },
-  { emoji: "🍷", name: "Tulip snifter", verdict: "ok", note: "Works in a pinch — concentrates aroma reasonably well." },
+  { emoji: "🥃", name: "Glencairn / Copita", verdict: "best", note: "Tulip bowl and narrow rim funnel aroma straight to your nose — best for nosing gin neat." },
+  { emoji: "🍸", name: "Copa (balloon)", verdict: "ok", note: "The one for your gin and tonic pass: room for ice and garnish." },
   { emoji: "🥃", name: "Rocks / shot glass", verdict: "avoid", note: "Built for cocktails and shots, not nosing. Skip it for tasting." },
 ];
 const V_COLOR: Record<string, string> = { best: "var(--gin-deep)", ok: "var(--amber)", avoid: "var(--error)" };
 const V_BG: Record<string, string> = { best: "var(--success-bg)", ok: "var(--warning-bg)", avoid: "var(--error-bg)" };
 const V_LABEL: Record<string, string> = { best: "Best", ok: "OK", avoid: "Avoid" };
 
-function Photo({ file, alt }: { file: string; alt: string }) {
-  return (
-    <img
-      src={`https://commons.wikimedia.org/wiki/Special:FilePath/${file}?width=900`}
-      alt={alt}
-      loading="lazy"
-      referrerPolicy="no-referrer"
-      onError={(e) => { (e.currentTarget.closest(".tg-photo") as HTMLElement)?.classList.add("noimg"); }}
-    />
-  );
-}
-
 export default function TastingGuide() {
   const a = articleBySlug("how-to-taste-gin")!;
-  const steps = a.sections.slice(0, 6); // Set up, Look, Nose, Taste, Finish, Add water
+  const steps = a.sections.slice(0, 6); // Set up, Look, Nose, Taste, Finish, With tonic
   const profiles = a.sections.find((s) => s.heading === "Nose");
-  const additives = a.sections.find((s) => s.heading === "Add water");
+  const additives = a.sections.find((s) => s.heading === "With tonic");
   const notesSection = a.sections.find((s) => s.heading === "Finish");
 
   const [picked, setPicked] = useState<Set<string>>(new Set());
@@ -51,7 +39,11 @@ export default function TastingGuide() {
         {/* Hero */}
         <div className="tg-hero">
           <div className="tg-photo">
-            <Photo file="Gin_barrels_aging.jpg" alt="Gin barrels aging in a rickhouse" />
+            <img
+              src="/photos/tile4.webp"
+              alt="Juniper berries close up"
+              onError={(e) => { (e.currentTarget.closest(".tg-photo") as HTMLElement)?.classList.add("noimg"); }}
+            />
           </div>
           <div className="tg-hero-text">
             <span className="kicker">Do a tasting</span>
@@ -85,7 +77,7 @@ export default function TastingGuide() {
         </div>
 
         {/* Color -> aging interactive strip */}
-        <div className="section-head"><span className="kicker">What the color tells you</span><h2>Read the Pour</h2></div>
+        <div className="section-head"><span className="kicker">Know your styles</span><h2>What’s in the Glass</h2></div>
         <div className="tg-colorstrip">
           {wineTypeGuides.map((g) => (
             <div className="tg-swatch" key={g.wineType} style={{ ["--sw" as string]: g.accent }}>
@@ -99,7 +91,7 @@ export default function TastingGuide() {
             </div>
           ))}
         </div>
-        <p className="muted tg-note">Tip: color comes from the barrel, not additives — gin can't be color-adjusted. A deep mahogany usually means more years or a hotter rickhouse spot, but don't judge richness by color alone.</p>
+        <p className="muted tg-note">Tip: most gin is clear. Colour usually comes from time in a cask or from fruit such as sloes; London gin is never coloured.</p>
 
         {/* Glassware comparison */}
         <div className="section-head"><span className="kicker">Gear</span><h2>The Right Glass</h2></div>

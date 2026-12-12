@@ -163,7 +163,7 @@ export default function Profile() {
               </div>
               <div>
                 <div className="label">Favorite gin</div>
-                <input className="field" value={p.favorite} onChange={(e) => set({ favorite: e.target.value })} placeholder="e.g. Château Margaux 2015" />
+                <input className="field" value={p.favorite} onChange={(e) => set({ favorite: e.target.value })} placeholder="e.g. Monkey 47" />
               </div>
               <div>
                 <div className="label">Phone (optional)</div>
