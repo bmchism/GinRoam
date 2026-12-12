@@ -18,7 +18,7 @@ export default function Learn() {
           <span className="kicker">Gin 101</span>
           <h1>Learn the Botanicals</h1>
           <p>
-            What gin is, how it's made, and what sets each style apart —
+            What gin is, how it's made, and what sets each style apart, 
             the foundation for a great tasting.
           </p>
         </div>
@@ -42,7 +42,7 @@ export default function Learn() {
           <div className="journey-scene" style={{ display: "grid", placeItems: "center", fontSize: 44 }}>🥃</div>
           <div className="journey-body">
             <div className="journey-title">The Gin Tasting Method</div>
-            <p>Look, nose, taste, finish — a structured approach to any pour of gin.</p>
+            <p>Look, nose, taste, finish: a structured approach to any pour of gin.</p>
             <span className="journey-go">Learn to taste →</span>
           </div>
         </Link>
@@ -98,7 +98,7 @@ export default function Learn() {
           <div className="journey-scene" style={{ display: "grid", placeItems: "center", fontSize: 44 }}>🌿</div>
           <div className="journey-body">
             <div className="journey-title">The 8-stage journey</div>
-            <p>Botanicals to glass — tap through an interactive, illustrated walkthrough of how gin is made.</p>
+            <p>Botanicals to glass: tap through an interactive, illustrated walkthrough of how gin is made.</p>
             <span className="journey-go">Start the journey →</span>
           </div>
         </Link>

@@ -15,23 +15,23 @@ export default function About() {
         <p className="lead">
           Gin Roam turns any get-together into a guided gin tasting. Build a
           flight, pour with friends, and let the app walk the table through color,
-          aroma, palate, and finish — then test what everyone learned with a quiz.
+          aroma, palate, and finish, then test what everyone learned with a quiz.
         </p>
 
         <div className="section-head"><span className="kicker">Why we built it</span><h2>Gin, demystified</h2></div>
         <p>
           Great gin is a clean spirit, juniper, and whatever else the distiller dreams up. We make it
           easy to learn how each bottle is made, what sets it apart, and how to taste it like you
-          mean it — from classic <strong>London Dry</strong> to new-wave botanical gins.
-          No snobbery, no gatekeeping — just a better night around the glass.
+          mean it, from classic <strong>London Dry</strong> to new-wave botanical gins.
+          No snobbery, no gatekeeping, just a better night around the glass.
         </p>
 
         <div className="section-head"><span className="kicker">How it works</span><h2>Learn it. Taste it. Host it.</h2></div>
         <ul className="info-list">
-          <li><strong>Learn</strong> — how gin is made and what makes each pour different.</li>
-          <li><strong>Taste</strong> — guided flights that score appearance, nose, palate, and finish.</li>
-          <li><strong>Host</strong> — friends join by QR on their phones, rate together, then take the quiz.</li>
-          <li><strong>Keep</strong> — private notes on every bottle, synced across your devices.</li>
+          <li><strong>Learn</strong>: how gin is made and what makes each pour different.</li>
+          <li><strong>Taste</strong>: guided flights that score appearance, nose, palate, and finish.</li>
+          <li><strong>Host</strong>: friends join by QR on their phones, rate together, then take the quiz.</li>
+          <li><strong>Keep</strong>: private notes on every bottle, synced across your devices.</li>
         </ul>
 
         <div className="section-head"><span className="kicker">Independence</span><h2>Not affiliated with any brand</h2></div>

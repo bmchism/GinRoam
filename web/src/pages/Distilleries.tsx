@@ -20,7 +20,7 @@ export default function Distilleries() {
         <div className="page-title">
           <span className="kicker">Meet the producers</span>
           <h1>Gin Distilleries</h1>
-          <p>From London to Kyoto — the places and people behind the bottles.</p>
+          <p>From London to Kyoto: the places and people behind the bottles.</p>
         </div>
 
         <div className="chips">
